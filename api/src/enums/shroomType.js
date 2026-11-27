@@ -1,0 +1,1 @@
+export const SHROOM_TYPE = ["Physique", "Magique"]
