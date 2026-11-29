@@ -1,18 +1,19 @@
 import "./Header.css"
 import Logo from "../assets/logo.png"
+import { NavLink } from "react-router"
 
 const Header = () => {
   return (
     <div className="header">
         <ul className="primaryMenu">
-            <li><a href="#"><img className="logo" src={Logo} alt="Logo" /></a></li>
-            <li><a className="menuLink" href="#">Accueil</a></li>
-            <li><a className="menuLink" href="#">Shrooms</a></li>
-            <li><a className="menuLink" href="#">Ennemis</a></li>
+            <li><NavLink to="/"><img className="logo" src={Logo} alt="Logo" /></NavLink></li>
+            <li><NavLink className="menuLink" to="/">Accueil</NavLink></li>
+            <li><NavLink className="menuLink" to="/shrooms">Shrooms</NavLink></li>
+            <li><NavLink className="menuLink" to="/enemies">Ennemis</NavLink></li>
         </ul>
         <ul className="secondaryMenu">
-            <li><a className="menuLink" href="#">Jouer à ShroomTD</a></li>
-            <li><a className="menuLink" href="#">Contribuer</a></li>
+            <li><NavLink className="menuLink" to="/download">Jouer à ShroomTD</NavLink></li>
+            <li><a className="menuLink" href="https://github.com/SparkasseLabank/Shroom-TD" target="blank">Contribuer</a></li>
         </ul>
     </div>
   )

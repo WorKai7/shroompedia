@@ -1,21 +1,16 @@
 import "./App.css"
-import Header from "./components/Header"
-import Splash from "./assets/splash.png"
-import Button from "./components/Button"
+import { Routes, Route } from "react-router"
+import HomePage from "./pages/HomePage"
+import ShroomPage from "./pages/ShroomPage"
+import EnemiesPage from "./pages/EnemiesPage"
 
 const App = () => {
     return (
-        <div className="app">
-            <Header />
-            <div className="center">
-                <h1>Bienvenue sur Shroompedia !</h1>
-                <img className="splash" src={Splash} alt="Splash" />
-                <div className="buttons">
-                    <Button text="Découvrez les tours de ShroomTD" />
-                    <Button text="Découvrez les ennemis de ShroomTD" />
-                </div>
-            </div>
-        </div>
+        <Routes>
+            <Route index element={<HomePage />} />
+            <Route path="/shrooms" element={<ShroomPage />} />
+            <Route path="/enemies" element={<EnemiesPage />} />
+        </Routes>
     )
 }
 
