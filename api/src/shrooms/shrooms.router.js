@@ -1,6 +1,7 @@
 import { Router } from "express";
-import { getAllShrooms } from "./shrooms.controller.js";
+import { getAllShrooms, getShroom } from "./shrooms.controller.js";
 
 export const shroomsRouter = Router()
 
 shroomsRouter.get("/", getAllShrooms)
+shroomsRouter.get("/:id", getShroom)

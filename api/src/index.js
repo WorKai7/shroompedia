@@ -1,4 +1,5 @@
 import express from "express"
+import path from "node:path"
 import { shroomsRouter } from "./shrooms/shrooms.router.js"
 import { enemiesRouter } from "./enemies/enemies.router.js"
 
@@ -6,6 +7,7 @@ const app = express()
 const port = 3000
 
 app.use(express.json())
+app.use("/images", express.static(path.join(process.cwd(), "images")))
 app.use("/shrooms", shroomsRouter)
 app.use("/enemies", enemiesRouter)
 
