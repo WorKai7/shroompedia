@@ -1,6 +1,7 @@
 import "./App.css"
 import Header from "./components/Header"
 import Splash from "./assets/splash.png"
+import Button from "./components/Button"
 
 const App = () => {
     return (
@@ -10,8 +11,8 @@ const App = () => {
                 <h1>Bienvenue sur Shroompedia !</h1>
                 <img className="splash" src={Splash} alt="Splash" />
                 <div className="buttons">
-                    <a href="#" className="btn">Découvrez les tours de ShroomTD</a>
-                    <a href="#" className="btn">Découvrez les ennemis de ShroomTD</a>
+                    <Button text="Découvrez les tours de ShroomTD" />
+                    <Button text="Découvrez les ennemis de ShroomTD" />
                 </div>
             </div>
         </div>
