@@ -9,6 +9,14 @@ export const shrooms = [
         description_sprite_back: "images/towers/descriptifs/classic_shroom_back.png"
     },
     {
+        name: "Stun Shroom",
+        type: "Magique",
+        sprite: "images/towers/stun_shroom.png",
+        description: "Le Stun Shroom est un vicieux dans l'âme, il hypnotise ses adversaires à l'aide de ses trois yeux ensorcelants. Ses ennemis, complètement accablés se retrouvent dans l'impossibilité de se mouvoir. Un vrai traquenard !",
+        description_sprite_front: "images/towers/descriptifs/stun_shroom.png",
+        description_sprite_front: "images/towers/descriptifs/stun_shroom_back.png"
+    },
+    {
         name: "Sniper Shroom",
         type: "Physique",
         sprite: "images/towers/sniper_shroom.png",
