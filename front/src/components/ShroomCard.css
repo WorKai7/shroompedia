@@ -1,0 +1,28 @@
+.card {
+    width: 275px;
+    display: flex;
+    flex-direction: column;
+    background-color: #eee;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.name {
+    font-size: 20px;
+}
+
+.sprite {
+    scale: 0.7;
+}
+
+.desc {
+    text-align: justify;
+    font-size: 14px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 18px;
+}
