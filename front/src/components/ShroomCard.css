@@ -1,5 +1,5 @@
 .card {
-    width: 275px;
+    width: 250px;
     display: flex;
     flex-direction: column;
     background-color: #eee;
@@ -12,7 +12,9 @@
 }
 
 .sprite {
-    scale: 0.7;
+    height: 150px;
+    object-fit: contain;
+    scale: 0.8
 }
 
 .desc {
