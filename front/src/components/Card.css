@@ -5,6 +5,8 @@
     background-color: #eee;
     border-radius: 15px;
     padding: 30px;
+    color: black;
+    box-shadow: #aaa 3px 4px 10px;
 }
 
 .name {
@@ -27,4 +29,12 @@
     align-items: center;
     justify-content: space-between;
     padding-bottom: 18px;
+}
+
+.sprite-Boss {
+    scale: 1;
+}
+
+.card-Boss {
+    box-shadow: darkred 3px 4px 15px;
 }

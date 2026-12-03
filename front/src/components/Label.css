@@ -16,5 +16,14 @@
 }
 
 .Magique {
-    background: violet;
+    background-color: violet;
+}
+
+.Random {
+    background-color: skyblue;
+}
+
+.Boss {
+    background-color: darkred;
+    color: white;
 }
