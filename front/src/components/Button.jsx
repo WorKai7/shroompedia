@@ -1,8 +1,8 @@
 import './Button.css'
 
-const Button = ({ text }) => {
+const Button = ({ text, type = "primary" }) => {
   return (
-    <div className="btn">
+    <div className={`btn ${type}`}>
         {text}
     </div>
   )

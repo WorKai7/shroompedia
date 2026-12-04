@@ -7,6 +7,11 @@
     padding: 30px;
     color: black;
     box-shadow: #aaa 3px 4px 10px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    scale: 1.02;
 }
 
 .name {
@@ -29,6 +34,18 @@
     align-items: center;
     justify-content: space-between;
     padding-bottom: 18px;
+}
+
+.card-body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.details-btn {
+    padding: 4px 8px;
 }
 
 .sprite-Boss {

@@ -11,7 +11,7 @@ const Label = ({ type }) => {
     return (
         <div className={className}>
             <img className="icon" src={icon} alt="Icon" />
-            <p>{type}</p>
+            {type}
         </div>
     )
 }
